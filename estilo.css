@@ -3,3 +3,14 @@ main{max-width:420px;margin:24px;background:#fff;border:1px solid #E3ECEA;border
 h1{font-size:24px;margin:12px 0 8px}p{font-size:15px;line-height:1.5;color:#4D605B}
 a.botao{display:inline-block;margin-top:12px;background:#0B7A6B;color:#fff;text-decoration:none;padding:14px 22px;border-radius:12px;font-weight:600}
 img{width:64px;height:64px;border-radius:14px}
+/* páginas de texto: termos, privacidade e exclusão de conta */
+body.texto{display:block;padding:0 16px}
+body.texto main{max-width:720px;margin:24px auto;text-align:left;padding:28px 28px 36px}
+body.texto h1{font-size:26px;margin:8px 0 4px}
+body.texto h2{font-size:18px;margin:28px 0 8px}
+body.texto p,body.texto li{font-size:15px;line-height:1.6;color:#2E4540}
+body.texto ul,body.texto ol{padding-left:22px}
+body.texto .data{color:#6B7F7A;font-size:14px;margin-top:0}
+body.texto a{color:#0B7A6B}
+body.texto .voltar{display:inline-block;margin-bottom:8px;text-decoration:none;font-size:14px}
+footer{margin-top:16px;font-size:13px;color:#6B7F7A}footer a{color:#0B7A6B}

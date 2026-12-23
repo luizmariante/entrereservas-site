@@ -4,3 +4,5 @@ Site estático do Entre Reservas, publicado pelo GitHub Pages.
 
 - `/` página inicial.
 - `/convite/` avisa que o convite por link não é mais usado (a faxineira entra na equipe pelo código dela, desde 22/12/2026) e leva ao app. Fica para quem abrir um link antigo.
+- `/termos/` Termos de uso e `/privacidade/` Política de privacidade, abertos pelo app no cadastro e em Configurações da conta.
+- `/excluir-conta/` como excluir a conta, com e sem o app (o Google Play exige esta página). Pedidos por e-mail são atendidos com `select public.excluir_conta_pelo_suporte('e-mail');` no SQL Editor do Supabase.
