@@ -1,10 +1,126 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entre Reservas</title><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/estilo.css"></head>
-<body><main>
-<img src="/favicon.png" alt="">
-<h1>Entre Reservas</h1>
-<p>As faxinas do seu Airbnb organizadas entre uma reserva e outra: o calendário chega sozinho e a sua equipe de limpeza recebe tudo pelo app.</p>
-<a class="botao" href="https://entre-reservas--main.expo.app/">Abrir o app</a>
-<footer><a href="/termos/">Termos de uso</a> · <a href="/privacidade/">Política de privacidade</a> · <a href="/excluir-conta/">Excluir conta</a></footer>
-</main></body></html>
+<title>Entre Reservas · Faxinas de imóveis de temporada</title>
+<meta name="description" content="A cada check-out, uma faxina na agenda da sua faxineira. O Entre Reservas lê o calendário do imóvel, avisa quando algo muda e mostra quanto pagar no mês.">
+<link rel="canonical" href="https://entrereservas.com.br/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Entre Reservas">
+<meta property="og:url" content="https://entrereservas.com.br/">
+<meta property="og:title" content="Entre Reservas: a faxina em dia, do check-out ao check-in">
+<meta property="og:description" content="O aplicativo que organiza as faxinas do seu imóvel de temporada e mantém a faxineira informada.">
+<meta property="og:image" content="https://entrereservas.com.br/imagens/compartilhar.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0B7A6B">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/imagens/icone-180.png">
+<link rel="preload" href="/fontes/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/pagina.css"></head>
+<body>
+
+<header class="faixa abertura"><div class="dentro">
+<nav aria-label="Principal">
+<img src="/imagens/logo-negativo.svg" alt="Entre Reservas" width="1160" height="190">
+<a class="some" href="#como-funciona">Como funciona</a>
+<a class="some" href="#faxineiras">Para faxineiras</a>
+<a class="some" href="#duvidas">Dúvidas</a>
+<a class="botao" href="#teste">Participar<span class="some"> do teste</span></a>
+</nav>
+<div class="duas">
+<div class="texto">
+<h1>A cada <span class="junto">check-out</span>, uma faxina na agenda</h1>
+<p>O Entre Reservas lê o calendário do seu imóvel de temporada, cria as faxinas e mantém a sua faxineira informada, até o próximo hóspede chegar.</p>
+<a class="botao" href="#teste">Participar do teste gratuito</a>
+<p class="nota">Em fase de teste para celulares Android. O Entre Reservas é independente e não é associado ao Airbnb nem endossado por ele.</p>
+</div>
+<div class="portas">
+<svg viewBox="0 0 620 640" aria-hidden="true"><path fill="#075A4F" d="M112 50h396v590H112z"/><path fill="#0A6A5D" d="M112 50h396l-46 590H158z"/><path fill="#fff" d="M112 50 12 6v634h100z"/><path fill="#fff" d="M508 50 608 6v634H508z"/><g fill="none" stroke="#C9DFDA" stroke-width="5" stroke-linejoin="round"><path d="M92 88 34 66v232l58 8zM92 360l-58 2v278h58zM528 88l58-22v232l-58 8zM528 360l58 2v278h-58z"/></g><g fill="#0B7A6B"><circle cx="97" cy="334" r="9"/><circle cx="523" cy="334" r="9"/></g><g fill="#FFC531"><path d="M140 118c3 24 3 24 27 27-24 3-24 3-27 27-3-24-3-24-27-27 24-3 24-3 27-27z"/><path d="M482 290c3 21 3 21 24 24-21 3-21 3-24 24-3-21-3-21-24-24 21-3 21-3 24-24z"/><path d="M142 440c2 15 2 15 17 17-15 2-15 2-17 17-2-15-2-15-17-17 15-2 15-2 17-17z"/></g></svg>
+<div class="tela"><img src="/imagens/calendario.webp" width="790" height="1501" alt="Calendário do aplicativo em janeiro de 2027, com as reservas em cinza e as faxinas marcadas nos dias de check-out" fetchpriority="high"></div>
+</div>
+</div>
+</div></header>
+
+<main>
+<section class="faixa problema"><div class="dentro duas">
+<div>
+<h2>Combinar por mensagem funciona até a primeira mudança</h2>
+<p>Todo fim de mês, o anfitrião consulta o calendário, monta a lista de faxinas e a envia à faxineira. Depois, entra uma reserva, outra é cancelada, e a lista precisa ser refeita.</p>
+<p>Na hora de pagar, resta procurar na conversa quantas faxinas foram feitas. O Entre Reservas foi criado por um anfitrião que passava por isso todos os meses.</p>
+</div>
+<ul class="conversa" aria-label="Exemplo de conversa entre anfitrião e faxineira">
+<li class="eu">Bom dia! Seguem as faxinas de janeiro: dias 3, 8, 13, 19 e 24.</li>
+<li>Combinado!</li>
+<li class="eu">Entrou mais uma reserva. Pode incluir o dia 31?</li>
+<li class="eu">E a do dia 13 foi cancelada.</li>
+<li>Já estou a caminho. A do dia 13 não é hoje?</li>
+<li class="eu">Quantas faxinas foram no mês, afinal?</li>
+</ul>
+</div></section>
+
+<section class="faixa" id="como-funciona"><div class="dentro">
+<h2>O que o aplicativo faz por você</h2>
+<div>
+<article class="recurso"><div><h3>As faxinas são criadas a partir das reservas</h3><p>Você informa o link do calendário do Airbnb uma única vez. O aplicativo consulta as reservas ao longo do dia e marca uma faxina em cada check-out. Também é possível alterar uma faxina ou incluir outra por conta própria.</p></div>
+<div class="quadro"><div class="tela"><img loading="lazy" src="/imagens/calendario.webp" width="790" height="1501" alt="Tela do calendário com o imóvel, a faxineira e as faxinas do mês"></div></div></article>
+<article class="recurso"><div><h3>Quando algo muda, os avisos são enviados</h3><p>A faxineira é avisada quando uma reserva é cancelada ou muda de data. Você recebe um aviso quando a faxina é concluída, quando há uma ocorrência no imóvel ou quando a faxineira tem um imprevisto.</p></div>
+<div class="quadro sol"><div class="tela"><img loading="lazy" src="/imagens/avisos.webp" width="790" height="1501" alt="Tela de avisos com uma faxina concluída e outra sem faxineira"></div></div></article>
+<article class="recurso"><div><h3>Você confere o imóvel pronto, mesmo a distância</h3><p>Ao finalizar a faxina, a faxineira pode enviar fotos, deixar um comentário e registrar uma ocorrência, como um item quebrado. Tudo fica guardado no dia da faxina.</p></div>
+<div class="quadro fim"><div class="tela"><img loading="lazy" src="/imagens/relatorio.webp" width="790" height="1501" alt="Relatório de uma faxina concluída, com três fotos e um comentário da faxineira"></div></div></article>
+<article class="recurso"><div><h3>O valor do mês já vem somado</h3><p>Veja quantas faxinas foram feitas em cada imóvel, quanto já foi pago e quanto falta pagar. O pagamento é feito fora do aplicativo, e você registra o comprovante para os dois consultarem.</p></div>
+<div class="quadro"><div class="tela"><img loading="lazy" src="/imagens/pagamentos.webp" width="790" height="1501" alt="Resumo de pagamentos de janeiro de 2027, com o total do mês, o valor pago e o valor a pagar"></div></div></article>
+</div>
+</div></section>
+
+<section class="faixa passos"><div class="dentro">
+<h2>Três passos para começar</h2>
+<ol>
+<li><h3>Cadastre o imóvel</h3><p>Informe o endereço, os horários, o valor da faxina e o link do calendário do Airbnb.</p></li>
+<li><h3>Adicione a faxineira</h3><p>Ela cria a própria conta e passa a você um código de seis caracteres.</p></li>
+<li><h3>Acompanhe a agenda</h3><p>As faxinas aparecem no celular dos dois e se atualizam conforme as reservas.</p></li>
+</ol>
+</div></section>
+
+<section class="faixa faxineiras" id="faxineiras"><div class="dentro duas">
+<div class="texto">
+<h2>Para a faxineira, todos os imóveis em uma só agenda</h2>
+<ul>
+<li>Faxinas de proprietários diferentes no mesmo calendário, cada imóvel com a sua cor.</li>
+<li>Endereço, horário e recados do proprietário na tela de cada faxina.</li>
+<li>Valores a receber e comprovantes organizados por mês.</li>
+<li>Se surgir um imprevisto, o proprietário pode ser avisado até a véspera.</li>
+</ul>
+<p class="chamada">Trabalha com faxinas de temporada? Apresente o Entre Reservas aos proprietários que você atende.</p>
+</div>
+<div class="tela"><img loading="lazy" src="/imagens/agenda.webp" width="790" height="1501" alt="Agenda da faxineira com faxinas de três imóveis de dois proprietários"></div>
+</div></section>
+
+<section class="faixa teste" id="teste"><div class="dentro duas">
+<div>
+<h2>Participe do teste antes do lançamento</h2>
+<p>Estamos convidando anfitriões e faxineiras para usar o aplicativo e contar o que precisa melhorar. O teste é gratuito.</p>
+<a class="botao" href="mailto:contato@entrereservas.com.br?subject=Quero%20participar%20do%20teste&amp;body=Ol%C3%A1!%20Gostaria%20de%20participar%20do%20teste%20do%20Entre%20Reservas.%0A%0ANome%3A%20%0ASou%20(anfitri%C3%A3o%20ou%20faxineira)%3A%20%0AE-mail%20da%20conta%20Google%20do%20meu%20celular%20Android%3A%20">Pedir acesso por e-mail</a>
+<p class="nota">Se preferir, escreva para <strong>contato@entrereservas.com.br</strong>. O seu e-mail será usado apenas para liberar o acesso e falar sobre o teste.</p>
+<p class="nota">O Entre Reservas é um serviço independente. Não é endossado pelo Airbnb, Inc. nem por suas afiliadas e não é associado a eles.</p>
+</div>
+<ul>
+<li>Celular com sistema Android</li>
+<li>E-mail da conta Google usada nesse celular</li>
+<li>Aplicativo instalado por, pelo menos, 14 dias</li>
+<li>Disposição para relatar o que não funcionou bem</li>
+</ul>
+</div></section>
+
+<section class="faixa duvidas" id="duvidas"><div class="dentro">
+<h2>Dúvidas frequentes</h2>
+<details open><summary>Preciso informar a minha senha do Airbnb?</summary><p>Não. O aplicativo usa apenas o link de exportação do calendário, que você copia no próprio Airbnb. Por ele, não é possível alterar reservas nem anúncios.</p></details>
+<details><summary>Funciona com outras plataformas de hospedagem?</summary><p>Por enquanto, o aplicativo lê somente o calendário do Airbnb. As faxinas de outras reservas podem ser incluídas manualmente.</p></details>
+<details><summary>A faxineira também precisa instalar o aplicativo?</summary><p>Sim. É no aplicativo que ela vê as faxinas, recebe os avisos e envia as fotos.</p></details>
+<details><summary>O aplicativo será cobrado?</summary><p>O teste é gratuito. Caso existam planos pagos no futuro, os preços e as condições serão informados com antecedência, e nada será cobrado sem a sua contratação expressa.</p></details>
+<details><summary>Há versão para iPhone?</summary><p>Ainda não. O teste é feito em celulares Android.</p></details>
+<details><summary>O pagamento da faxineira passa pelo aplicativo?</summary><p>Não. O valor é combinado e pago diretamente entre vocês. O aplicativo apenas soma as faxinas e guarda os registros.</p></details>
+<details><summary>O Entre Reservas indica faxineiras?</summary><p>Não. O aplicativo organiza o trabalho com a profissional que você já conhece e escolheu.</p></details>
+</div></section>
+</main>
+
+<footer><div class="dentro">
+<img src="/imagens/logo-negativo.svg" alt="Entre Reservas" width="1160" height="190">
+<nav aria-label="Rodapé"><a href="mailto:contato@entrereservas.com.br">contato@entrereservas.com.br</a><a href="/termos/">Termos de uso</a><a href="/privacidade/">Política de privacidade</a><a href="/excluir-conta/">Excluir conta</a><a href="https://entre-reservas--main.expo.app/">Já participo do teste</a></nav>
+<p>As telas mostram dados fictícios. Airbnb é marca da Airbnb, Inc.</p>
+</div></footer>
+</body></html>

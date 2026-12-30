@@ -1,0 +1,94 @@
+/* página inicial (as páginas de texto usam estilo.css) */
+@font-face{font-family:Inter;src:url(/fontes/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fredoka;src:url(/fontes/fredoka-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--verde:#0B7A6B;--escuro:#075A4F;--claro:#DDF0EC;--sol:#FFC531;--noite:#1F2A44;--tinta:#14302A;--suave:#48605A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Inter,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:clamp(23px,2.4vw,29px);line-height:1.18}
+p{margin:0;max-width:60ch}a{color:inherit}img,svg{display:block;max-width:100%}
+.faixa{padding:clamp(56px,8vw,104px) max(5vw,20px)}
+.dentro{max-width:1160px;margin:0 auto}
+.botao{display:inline-block;background:var(--sol);color:var(--noite);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:14px;line-height:1.3}
+.botao:hover{background:#FFD15C}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sol);outline-offset:3px;border-radius:6px}
+.tela{border:9px solid var(--escuro);border-radius:34px;background:#F4F5FA;overflow:hidden}
+.tela img{width:100%;height:auto}
+
+.abertura{background:var(--verde);color:#fff;padding-top:22px;padding-bottom:0;overflow:hidden}
+nav{display:flex;align-items:center;gap:28px}
+nav img{width:210px;height:auto;margin-right:auto}
+nav a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}nav a:not(:first-child):hover{text-decoration:underline;text-underline-offset:5px}
+.abertura .duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:32px;align-items:center;margin-top:20px}
+.junto{white-space:nowrap}
+.abertura .texto p{font-size:19px;margin:22px 0 30px;max-width:44ch}
+.abertura .nota{font-size:14px!important;margin:18px 0 0!important;color:#D5ECE7}
+.portas{position:relative;height:600px}
+.portas>svg{position:absolute;left:50%;top:10px;height:640px;width:auto;max-width:none;transform:translateX(-50%)}
+.portas .tela{position:absolute;left:50%;top:64px;width:294px;transform:translateX(-50%)}
+
+.problema{background:var(--claro)}
+.problema .duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.problema p{margin-top:20px}
+.conversa{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.conversa li{background:#fff;padding:12px 18px;border-radius:6px 18px 18px 18px;max-width:84%;font-size:16px;line-height:1.45}
+.conversa li.eu{justify-self:end;background:#BFE3DB;border-radius:18px 6px 18px 18px}
+.conversa li small{display:block;font-size:13px;color:var(--suave)}
+
+.recurso{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,7vw,104px);align-items:center;margin-top:clamp(48px,7vw,88px)}
+.recurso:nth-child(even) .quadro{order:-1}
+.recurso p{margin-top:14px;color:var(--suave)}
+.quadro{background:var(--claro);border-radius:32px;height:440px;overflow:hidden;padding:44px 20px 0}
+.quadro .tela{width:min(330px,100%);margin:0 auto}
+.quadro.sol{background:#FFE7A8}
+.quadro.fim{display:flex;align-items:flex-end;padding:0 20px 44px}
+
+.passos{background:var(--verde);color:#fff}
+.passos ol{list-style:none;counter-reset:p;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.passos li{counter-increment:p}.passos li::before{content:counter(p);display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#fff;color:var(--verde);font:600 28px/1 Fredoka,sans-serif;margin-bottom:20px}
+.passos li p{margin-top:10px;color:#E3F3F0}
+
+.faxineiras{background:var(--noite);color:#fff;padding-bottom:0;overflow:hidden}
+.faxineiras .duas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.faxineiras ul{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.faxineiras li{padding-left:34px;position:relative;max-width:52ch}
+.faxineiras li::before{content:"";position:absolute;left:2px;top:4px;width:20px;height:20px;background:var(--sol);clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%)}
+.faxineiras .texto{padding-bottom:clamp(56px,8vw,104px)}
+.faxineiras .chamada{margin-top:28px;font-weight:600}
+.faxineiras .tela{border-color:#0F172B;width:min(310px,100%);margin:0 auto;height:520px;border-bottom:0;border-radius:34px 34px 0 0}
+
+.teste{background:var(--sol);color:var(--noite)}
+.teste .duas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.teste p{margin-top:18px}
+.teste .botao{background:var(--noite);color:#fff;margin-top:26px}.teste .botao:hover{background:#2E3D61}
+.teste .nota{font-size:14px;line-height:1.55}
+.teste ul{background:#fff;border-radius:26px;margin:0;padding:30px 32px 30px 52px;display:grid;gap:12px}
+
+.duvidas .dentro{max-width:820px}
+.duvidas h2{margin-bottom:26px}
+details{border-top:1px solid #CFE0DC}details:last-child{border-bottom:1px solid #CFE0DC}
+summary{cursor:pointer;font-weight:600;padding:20px 36px 20px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:26px;font-weight:400;color:var(--verde)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 22px;color:var(--suave)}
+
+footer{background:var(--escuro);color:#DCEFEB;padding:44px max(5vw,20px);font-size:15px}
+footer .dentro{display:grid;gap:22px}
+footer img{width:190px;height:auto}
+footer nav{flex-wrap:wrap;gap:4px 26px}footer nav a{font-weight:500;font-size:15px}
+footer p{font-size:14px;max-width:80ch}
+
+@media(max-width:860px){
+nav .some{display:none}
+.abertura .duas,.problema .duas,.recurso,.faxineiras .duas,.teste .duas{grid-template-columns:minmax(0,1fr)}
+.abertura .duas{margin-top:40px;gap:12px}
+.recurso:nth-child(even) .quadro{order:0}
+.recurso{gap:26px}.passos ol{grid-template-columns:minmax(0,1fr)}
+.portas{height:470px}.portas>svg{height:500px;top:0}.portas .tela{width:226px;top:52px}
+.quadro{height:400px}.faxineiras .texto{padding-bottom:0}.faxineiras .tela{height:440px}
+.abertura .texto p{font-size:18px}
+}
+@media(max-width:460px){nav img{width:170px}nav .botao{padding:10px 14px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
